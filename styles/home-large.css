@@ -14,26 +14,43 @@
 
     /* HEADER */
 
-    header {
-        flex-direction: row;
-        justify-content: space-between;
-        padding: 12px 5%;
-    }
+header {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding: 12px 5%;
+}
 
-    .logo img {
-        width: 85px;
-        height: 85px;
-    }
+.logo img {
+    width: 85px;
+    height: 85px;
+}
 
-    nav {
-        justify-content: flex-end;
-        gap: 20px;
-        width: auto;
-    }
+/* Hide hamburger on larger screens */
 
-    nav a {
-        font-size: 16px;
-    }
+#menu-button {
+    display: none;
+}
+
+/* Display navigation normally */
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    width: auto;
+    padding: 0;
+    background-color: transparent;
+}
+
+nav a {
+    width: auto;
+    font-size: 16px;
+    padding: 5px;
+    border: none;
+}
 
 
     /* HERO */
