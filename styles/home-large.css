@@ -1,0 +1,483 @@
+/* =========================================
+   1. TABLET AND LARGER SCREENS
+========================================= */
+
+@media screen and (min-width: 600px) {
+
+    /* GENERAL */
+
+    body {
+        max-width: 1600px;
+        margin: 0 auto;
+    }
+
+
+    /* HEADER */
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 5%;
+    }
+
+    .logo img {
+        width: 85px;
+        height: 85px;
+    }
+
+    nav {
+        justify-content: flex-end;
+        gap: 20px;
+        width: auto;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero-content {
+        padding: 40px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content h2 {
+        font-size: clamp(38px, 5vw, 55px);
+        max-width: 750px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        max-width: 550px;
+    }
+
+
+    /* ABOUT */
+
+    .about-section {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 30px;
+        padding: 45px 5%;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-description h2 {
+        font-size: 28px;
+    }
+
+    .mission-vision {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+
+    /* WHY CHOOSE US */
+
+    .choose-section {
+        padding: 45px 5%;
+    }
+
+    .choose-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .choose-card {
+        padding: 22px;
+    }
+
+
+    /* PROGRAMS */
+
+    .program-activities {
+        padding: 45px 5%;
+    }
+
+    .program-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .program-card img {
+        height: 180px;
+    }
+
+
+    /* ACTIVITIES */
+
+    .activities-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .activity-card {
+        padding: 18px 10px;
+    }
+
+
+    /* PRINCIPAL */
+
+    .principal-gallery {
+        padding: 45px 5%;
+    }
+
+    .principal-section {
+        grid-template-columns: 35% 1fr;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .principal-section > img {
+        width: 100%;
+        max-width: 300px;
+        height: 320px;
+    }
+
+    .principal-message h2 {
+        font-size: 26px;
+    }
+
+
+    /* GALLERY */
+
+    .gallery-section {
+        margin-top: 45px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .gallery-container img {
+        height: 170px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+}
+
+
+/* =========================================
+   2. DESKTOP SCREENS
+========================================= */
+
+@media screen and (min-width: 1024px) {
+
+    /* HEADER */
+
+    header {
+        padding: 12px 6%;
+    }
+
+    .logo img {
+        width: 95px;
+        height: 95px;
+    }
+
+    nav {
+        gap: 35px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-content {
+        padding: 50px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content h2 {
+        font-size: 58px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+    }
+
+
+    /* ABOUT */
+
+    .about-section {
+        grid-template-columns: 45% 55%;
+        padding: 55px 7%;
+        gap: 40px;
+    }
+
+    .about-image img {
+        height: 380px;
+    }
+
+    .about-description h2 {
+        font-size: 30px;
+    }
+
+    .about-description p,
+    .info-card p {
+        font-size: 15px;
+    }
+
+
+    /* WHY CHOOSE US */
+
+    .choose-section {
+        padding: 55px 7%;
+        margin: 15px;
+        border-radius: 20px;
+    }
+
+    .choose-section > h2 {
+        font-size: 30px;
+    }
+
+    .choose-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .choose-card {
+        min-width: 0;
+        padding: 25px 15px;
+        transition: transform 0.3s ease;
+    }
+
+    .choose-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .choose-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+
+    /* PROGRAMS AND ACTIVITIES */
+
+    .program-activities {
+        display: grid;
+        grid-template-columns: 65% 35%;
+        gap: 25px;
+        padding: 50px 6%;
+        align-items: start;
+    }
+
+    .programs {
+        min-width: 0;
+    }
+
+    .programs h2,
+    .activities h2 {
+        font-size: 25px;
+    }
+
+    .program-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .program-card {
+        min-width: 0;
+        padding: 15px;
+    }
+
+    .program-card img {
+        height: 150px;
+    }
+
+    .program-card h3 {
+        font-size: 17px;
+    }
+
+    .activities {
+        margin-top: 0;
+        min-width: 0;
+    }
+
+    .activities-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .activity-card img {
+        width: 55px;
+        height: 55px;
+    }
+
+
+    /* PRINCIPAL AND GALLERY */
+
+    .principal-gallery {
+        display: grid;
+        grid-template-columns: 55% 45%;
+        gap: 25px;
+        padding: 40px 5%;
+        align-items: start;
+    }
+
+    .principal-section {
+        grid-template-columns: 38% 62%;
+        gap: 20px;
+        align-items: center;
+        min-width: 0;
+    }
+
+    .principal-section > img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .principal-message h2 {
+        font-size: 23px;
+    }
+
+    .gallery-section {
+        margin-top: 0;
+        min-width: 0;
+    }
+
+    .gallery-heading h2 {
+        font-size: 23px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .gallery-container img {
+        width: 100%;
+        height: 140px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 50px 6% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1.5fr 1fr 1.5fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-about h2 {
+        font-size: 21px;
+    }
+
+    .footer-container h3 {
+        font-size: 18px;
+    }
+
+    .footer-container p,
+    .footer-container a {
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   3. LARGE DESKTOP SCREENS
+========================================= */
+
+@media screen and (min-width: 1400px) {
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero-content {
+        padding-left: 8%;
+    }
+
+    .about-section {
+        padding: 60px 8%;
+    }
+
+    .choose-section {
+        margin: 20px 5%;
+    }
+
+    .program-activities {
+        padding: 60px 7%;
+    }
+
+    .principal-gallery {
+        padding: 50px 6%;
+    }
+
+}
+
+
+/* =========================================
+   4. TABLET AND DESKTOP LANDSCAPE
+========================================= */
+
+@media screen and (min-width: 600px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+}
+
+
+/* =========================================
+   5. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}
