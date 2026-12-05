@@ -59,8 +59,8 @@ header {
 }
 
 .logo img {
-    width: 65px;
-    height: 65px;
+    width: auto;
+    height: 7rem;
     object-fit: cover;
     border-radius: 50%;
 }
@@ -114,8 +114,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #e49b17;
-    background-color: #f0f4fa;
+    border-bottom:3px solid #38c70d;
 }
 
 /* =========================================
@@ -144,7 +143,8 @@ nav a:hover {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.45);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.817), rgba(0, 0, 0, 0.813), rgba(0, 0, 0, 0.256), rgba(0, 0, 0, 0));
+    /* background: rgba(0, 0, 0, 0.45); */
 }
 
 .hero-content {
@@ -157,13 +157,14 @@ nav a:hover {
 
 .hero-content h1 {
     font-size: 22px;
-    color: #fff;
+    color: #37d137;
 }
 
 .hero-content h2 {
     font-size: clamp(28px, 7vw, 42px);
-    color: #fff;
+    color: #fcfcfe;
     margin: 8px 0;
+    text-shadow: 1px 1px #0b032c;
 }
 
 .hero-content p {
@@ -175,7 +176,8 @@ nav a:hover {
 
 .hero-button {
     display: inline-block;
-    background-color: #e6a323;
+    margin-top: 1rem;
+    background-color: #35e00a;
     color: #fff;
     padding: 10px 20px;
     border-radius: 5px;
@@ -184,7 +186,7 @@ nav a:hover {
 }
 
 .hero-button:hover {
-    background-color: #c78308;
+    background-color: #080bc7;
 }
 
 
@@ -458,6 +460,219 @@ nav a:hover {
     height: 130px;
     object-fit: cover;
     border-radius: 8px;
+}
+
+/* ======================================
+   ABOUT PAGE
+====================================== */
+
+/* ABOUT HERO */
+
+.about-hero {
+    min-height: 350px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* padding: 40px 20px; */
+    background-image: url("../images/image-2.png");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: relative;
+    inset: 0;
+    ;
+}
+
+.about-hero-content {
+    position: absolute;
+    /* z-index: 1; */
+    /* max-width: 650px; */
+    background-color: rgba(0, 0, 0, 0.623);
+    height: 100%;
+    width: 100%;
+}
+
+.about-hero h1 {
+    margin-top: 15rem;
+    font-size: 38px;
+    /* margin-bottom: 12px; */
+}
+
+.about-hero p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+
+
+
+/* SCHOOL STORY */
+
+.school-story {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.story-image img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.story-content h2 {
+    color: #062c65;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.story-content p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+
+/* SCHOOL HISTORY */
+
+.school-history {
+    background-color: #f4f7fc;
+}
+
+.history-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.history-content p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-vision-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.mission-card,
+.vision-card {
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #f4f7fc;
+    border-radius: 8px;
+    border-bottom: 4px solid #e49b17;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.mission-card h3,
+.vision-card h3 {
+    color: #062c65;
+    margin-bottom: 12px;
+}
+
+.mission-card p,
+.vision-card p {
+    font-size: 14px;
+}
+
+
+/* CORE VALUES */
+
+.core-values {
+    background-color: #f4f7fc;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.value-card {
+    background-color: white;
+    padding: 20px 12px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.value-card h3 {
+    color: #062c65;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    font-size: 13px;
+}
+
+
+/* WHY CHOOSE US */
+
+.choose-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.choose-card {
+    padding: 25px 20px;
+    border-radius: 8px;
+    background-color: #f4f7fc;
+    border-left: 4px solid #e49b17;
+}
+
+.choose-card h3 {
+    color: #062c65;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.choose-card p {
+    font-size: 14px;
+}
+
+
+/* CALL TO ACTION */
+
+.about-cta {
+    background-color: #062c65;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.about-cta h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.about-cta p {
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+.about-cta a {
+    display: inline-block;
+    background-color: #e49b17;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
 }
 
 

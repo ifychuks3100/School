@@ -14,43 +14,48 @@
 
     /* HEADER */
 
-header {
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    padding: 12px 5%;
-}
+    header {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        padding: 12px 5%;
+    }
+    header a {
+        height: 100%;
+        width: auto;
+        margin: 0;
+    }
 
-.logo img {
-    width: 85px;
-    height: 85px;
-}
+    .logo img {
+        width: auto;
+        height: 100%;
+    }
 
-/* Hide hamburger on larger screens */
+    /* Hide hamburger on larger screens */
 
-#menu-button {
-    display: none;
-}
+    #menu-button {
+        display: none;
+    }
 
-/* Display navigation normally */
+    /* Display navigation normally */
 
-nav {
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 20px;
-    width: auto;
-    padding: 0;
-    background-color: transparent;
-}
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 20px;
+        width: auto;
+        padding: 0;
+        background-color: transparent;
+    }
 
-nav a {
-    width: auto;
-    font-size: 16px;
-    padding: 5px;
-    border: none;
-}
+    nav a {
+        width: auto;
+        font-size: 16px;
+        padding: 5px;
+        border: none;
+    }
 
 
     /* HERO */
@@ -392,6 +397,108 @@ nav a {
         width: 100%;
         height: 140px;
     }
+    /* ======================================
+   ABOUT PAGE - TABLET
+====================================== */
+
+@media screen and (min-width: 600px) {
+
+    .about-hero {
+        min-height: 430px;
+    }
+
+    .about-hero h1 {
+        font-size: 50px;
+    }
+
+    .about-hero p {
+        font-size: 18px;
+    }
+
+    .school-story {
+        flex-direction: row;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .story-image,
+    .story-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .story-image img {
+        height: 350px;
+    }
+
+    .mission-vision-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .values-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .choose-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ======================================
+   ABOUT PAGE - DESKTOP
+====================================== */
+
+@media screen and (min-width: 1024px) {
+
+    .about-hero {
+        min-height: 500px;
+    }
+
+    .about-hero h1 {
+        font-size: 60px;
+    }
+
+    .school-story {
+        gap: 55px;
+    }
+
+    .story-image img {
+        height: 420px;
+    }
+
+    .story-content h2 {
+        font-size: 32px;
+    }
+
+    .story-content p {
+        font-size: 16px;
+    }
+
+    .choose-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+
+/* ======================================
+   LARGE DESKTOP
+====================================== */
+
+@media screen and (min-width: 1400px) {
+
+    .about-hero {
+        min-height: 550px;
+    }
+
+    .school-story {
+        gap: 70px;
+    }
+
+    .story-image img {
+        height: 450px;
+    }
+}
 
 
     /* FOOTER */
