@@ -28,7 +28,7 @@
 
     .logo img {
         width: auto;
-        height: 100%;
+        height: 5rem;
     }
 
     /* Hide hamburger on larger screens */
@@ -109,15 +109,21 @@
 
     .choose-section {
         padding: 45px 5%;
+        padding: 55px 7%;
+        margin: 15px;
+        border-radius: 20px;
     }
 
     .choose-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 22px;
+        gap: 15px;
     }
 
     .choose-card {
         padding: 22px;
+        height: 20rem;
+        width: 100%;
+        align-content: center;
     }
 
 
@@ -185,6 +191,69 @@
         height: 170px;
     }
 
+    /* ACADEMICS */
+
+    .academic-hero{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0;
+        padding: 1rem 5%;
+        /* border: 2px solid #000; */
+        height: 25rem;
+        background-image:linear-gradient(to right, rgba(36, 150, 5, 0.829), rgba(36, 150, 5, 0.4), rgba(36, 150, 5, 0.267), rgb(255, 255, 255));
+
+    }
+
+    .image-container {
+        position: relative;
+        width: 40%;
+        height: 100%;
+        /* border: 2px solid #000; */
+        align-content: center;
+        margin: 0;
+    }
+    .academic-hero-content{
+        font-size: larger;
+        font-family:sans-serif
+    }
+    .academic-hero-content h1{
+        color: #050b7dca;
+    }
+    .academic-hero-content strong{
+        font-size: 20px;
+    }
+    .academic-hero-content p{
+        font-size: 15px;
+    }
+
+    #hero-image-back {
+        /* margin-top: 1rem; */
+        width: 70%;
+        height: 70%;
+        /* justify-self: center; */
+        place-self: center;
+        object-fit: contain;
+        display: block;
+    }
+
+    #hero-image-front {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        width: 100%;
+        max-width: 800px;
+        max-height: 1000px;
+        height: 100%;
+        /* border: 2px solid #000; */
+
+        object-fit: contain;
+        display: block;
+        z-index: 2;
+    }
 
     /* FOOTER */
 
