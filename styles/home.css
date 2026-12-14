@@ -46,11 +46,11 @@ section {
 ========================================= */
 
 header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     justify-content: space-between;
-    padding: 0px 18px;
+    /* align-items: center; */
+    padding: 0;
     background-color: white;
     height: 10vh;
     position: sticky;
@@ -61,6 +61,7 @@ header {
 
 .logo img {
     width: auto;
+    margin: 0 10px;
     height: 4rem;
     object-fit: cover;
     border-radius: 50%;
@@ -71,15 +72,15 @@ header {
 .btn {
   
     width: 100px;
-    height: 50%;
+    height: 70%;
     text-align: center;
-    padding: 0;
+    padding: 5px;
     margin: 0;
     background: none;
     cursor: pointer;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: bold;
-    border: 1px solid black;
+    justify-self: end;
 }
 
 /* NAVIGATION */
@@ -88,14 +89,18 @@ nav {
     display: none;
     flex-direction: column;
     align-items: center;
+    grid-column: 2/3;
     width: 100%;
+    place-self: end;
     gap: 0;
     background-color: white;
-    padding: 10px 0;
+    padding: 5px 0;
 }
 
 nav.show {
     display: flex;
+    margin-top: 0;
+    border: 1px solid black;
 
 }
 
