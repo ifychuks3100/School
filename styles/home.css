@@ -52,6 +52,7 @@ header {
     justify-content: space-between;
     padding: 5px 18px;
     background-color: white;
+    height: 12vh;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -166,6 +167,7 @@ nav a:hover {
     max-width: 450px;
     font-size: 14px;
     margin: 12px 0 20px;
+    text-shadow: 1px 1px #0b032c;
     color: #fff;
 }
 
@@ -173,16 +175,17 @@ nav a:hover {
     display: inline-block;
     margin-top: 1rem;
     background-color: #35e00a;
-    color: #fff;
+    color: #00030c;
     padding: 10px 20px;
     border-radius: 5px;
     font-size: 14px;
     font-weight: bold;
+    border-style: none
 }
 
-.hero-button:hover {
+/* .hero-button:hover {
     background-color: #080bc7;
-}
+} */
 
 
 /* =========================================
@@ -314,6 +317,10 @@ nav a:hover {
     gap: 18px;
 }
 
+.program-container h3{
+    margin: 30px 0;
+}
+
 .program-card {
     padding: 18px;
     border-radius: 12px;
@@ -322,7 +329,7 @@ nav a:hover {
 
 .program-card img {
     width: 100%;
-    height: 170px;
+    height: 20rem;
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 12px;
@@ -330,24 +337,28 @@ nav a:hover {
 
 .program-card h3 {
     font-size: 25px;
+    color: #0e288d;
+    font-weight: 800;
     margin-bottom: 8px;
 }
 
 .program-card p {
     font-size: 17px;
+    color: rgb(20, 1, 1);
+    font-weight: 400;
     font-family: Arial, Helvetica, sans-serif;
 }
 
 .peach {
-    background-color: rgba(245, 2, 2, 0.12);
+    background-color: rgba(249, 7, 7, 0.345);
 }
 
 .blue {
-    background-color: rgba(2, 141, 254, 0.15);
+    background-color: rgba(2, 141, 254, 0.418);
 }
 
 .green {
-    background-color: rgba(17, 227, 55, 0.15);
+    background-color: rgba(17, 227, 56, 0.445);
 }
 
 
@@ -374,13 +385,13 @@ nav a:hover {
 
 .activity-card img {
     width: 50px;
-    height: 50px;
+    height: 90px;
     object-fit: contain;
     margin: 0 auto 8px;
 }
 
 .activity-card p {
-    font-size: 13px;
+    font-size: 17px;
     font-weight: 600;
 }
 
@@ -486,9 +497,15 @@ nav a:hover {
 
 .gallery-container div img {
     width: 100%;
-    height: 90%;
+    height: 80%;
     object-fit: cover;
     border-radius: 8px;
+}
+.gallery-container div p{
+    font-size: large;
+    text-align: center;
+    font-weight: 600;
+    margin: 2rem;
 }
 
 /* Animation delays */
@@ -590,6 +607,10 @@ footer {
     margin-bottom: 10px;
 }
 
+.footer-about p{
+    color: #f5bd4e;
+}
+
 .footer-container h3 {
     font-size: 17px;
     margin-bottom: 12px;
@@ -597,7 +618,7 @@ footer {
 }
 
 .footer-container p,
-.footer-container a {
+.footer-container a{
     font-size: 13px;
     line-height: 2;
 }
@@ -612,7 +633,19 @@ footer {
 
 .footer-links a:hover,
 .footer-social a:hover {
-    color: #f5bd4e;
+    color: #00ff3c;
+    font-size: 14px;
+}
+
+.footer-social a{
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+.footer-social img{
+    width: 30px;
+    height: auto;
+    border-radius: 50px;
 }
 
 .footer-bottom {
@@ -623,7 +656,7 @@ footer {
 }
 
 .footer-bottom p {
-    font-size: 12px;
+    font-size: 14px;
     margin-bottom: 8px;
 }
 

@@ -18,7 +18,8 @@
         flex-direction: row;
         flex-wrap: nowrap;
         justify-content: space-between;
-        padding: 12px 5%;
+        padding: .2rem 5%;
+        
     }
     header a {
         height: 100%;
@@ -26,6 +27,10 @@
         margin: 0;
     }
 
+    header a:hover{
+        border-radius: 25px;
+        padding: 0 20px;
+    }
     .logo img {
         width: auto;
         height: 5rem;
@@ -52,7 +57,7 @@
 
     nav a {
         width: auto;
-        font-size: 16px;
+        font-size: 20px;
         padding: 5px;
         border: none;
     }
@@ -80,6 +85,7 @@
     .hero-content p {
         font-size: 16px;
         max-width: 550px;
+        text-shadow: 1px 1px #0b032c;
     }
 
 
@@ -138,7 +144,7 @@
     }
 
     .program-card img {
-        height: 180px;
+        height: 20rem;
     }
 
 
@@ -211,6 +217,12 @@
         gap: 35px;
     }
 
+    .footer-bottom p{
+        place-items: center;
+        width: 100%;
+        font-size: 15px;
+    }
+
 }
 
 
@@ -224,15 +236,18 @@
 
     header {
         padding: 12px 6%;
+        height: 12vh;
     }
 
     .logo img {
-        width: 95px;
-        height: 95px;
+        width: 75px;
+        height: 75px;
+        /* border: 1px solid black; */
     }
 
     nav {
         gap: 35px;
+        margin: 0;
     }
 
     nav a {
@@ -259,6 +274,12 @@
     }
 
     .hero-content p {
+        font-size: 17px;
+        text-shadow: 1px 1px #0b032c;
+    }
+
+    .hero-content button{
+        padding: 15px;
         font-size: 17px;
     }
 
@@ -344,11 +365,11 @@
     .program-card {
         min-width: 0;
         padding: 15px;
-        height: 90vh;
+        height: 110vh;
     }
 
     .program-card img {
-        height: 150px;
+        height: 15rem;
     }
 
     .activities {
@@ -417,8 +438,8 @@
     }
 
     .gallery-container img {
-        width: 100%;
-        height: 140px;
+        width: 70%;
+        height: auto;
     }
 
     /* FOOTER */
