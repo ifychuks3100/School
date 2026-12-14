@@ -368,7 +368,7 @@
     .program-card {
         min-width: 0;
         padding: 15px;
-        height: 110vh;
+        height: auto;
     }
 
     .program-card img {
