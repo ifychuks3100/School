@@ -24,18 +24,16 @@
             <img src="images/logo-1.jpeg" alt="The Giantsteps Trasjo School logo">
         </a>
 
-        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+        <span class="btn" id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </span>
 
         <nav id="navigation" aria-label="Main navigation">
             <a href="home.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="academics.html">Academics</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="contact.html">Contact</a>
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
         </nav>
 
     </header>
@@ -157,13 +155,43 @@
     
                 </article>
 
+                <article class="choose-card">
+                    <img src="images/sports.png"
+                        alt="School extracurricular activities"
+                        loading="lazy">
+
+                    <h3>24/7 Power Supply</h3>
+
+    
+                </article>
+
+                <article class="choose-card">
+                    <img src="images/sports.png"
+                        alt="School extracurricular activities"
+                        loading="lazy">
+
+                    <h3>Standard Teacher to Student Ratio</h3>
+
+    
+                </article>
+
+                <article class="choose-card">
+                    <img src="images/sports.png"
+                        alt="School extracurricular activities"
+                        loading="lazy">
+
+                    <h3>CCTV Surveillance</h3>
+
+    
+                </article>
+
             </div>
 
         </section>
 
 
         <!-- ACADEMIC PROGRAMS AND ACTIVITIES -->
-        <section class="program-activities">
+        <section class="program-activities" id="academics">
 
             <section class="programs" id="programs">
 
@@ -254,6 +282,13 @@
                         <p>Excursion</p>
                     </article>
 
+                    <article class="activity-card">
+                        <img src="images/excursion.png"
+                            alt="School excursion"
+                            loading="lazy">
+                        <p>Chess</p>
+                    </article>
+
                 </div>
 
             </section>
@@ -266,21 +301,21 @@
 
             <section class="principal-section">
 
-                <img src="images/principal-image.jpg"
-                    alt="School principal"
+                <img src="images/proprietress.jpg"
+                    alt="School proprietress"
                     loading="lazy">
 
                 <div class="principal-message">
 
-                    <h2>Principal's Message</h2>
+                    <!-- <h2>Principal's Message</h2> -->
 
                     <p>
-                        [Insert the principal's welcome message here.]
-                    </p>
+                        "At The Giantsteps Trasjo School, we believe that every child has unique potential and deserves an environment where they can learn, grow, explore, and succeed.
+We recognise that education is a partnership between the school, parents, and the wider community. Together, we can build a strong foundation for our children's future and help them discover their abilities and achieve their dreams."
 
-                    <h3>[Principal's Name]</h3>
+                    <h3>Mrs. Eterigho Erezi </h3>
 
-                    <p>Principal</p>
+                    <p>Proprietress</p>
 
                 </div>
 
@@ -292,29 +327,32 @@
 
                 <div class="gallery-heading">
                     <h2>Photo Gallery</h2>
-
-                    <a href="[Gallery Page URL]">View All</a>
                 </div>
 
-                <div class="gallery-container">
+                <section class="gallery-container">
 
-                    <img src="images/gallery1.jpg"
+                    <div><img src="images/gallery1.jpg"
                         alt="School gallery photograph 1"
                         loading="lazy">
-
-                    <img src="images/gallery2.jpg"
+                        <p>Gallery Image 1</p>
+                    </div>
+                    <div><img src="images/gallery2.jpg"
                         alt="School gallery photograph 2"
                         loading="lazy">
-
-                    <img src="images/gallery3.jpg"
+                        <p>Gallery Image 2</p>
+                    </div>
+                    <div><img src="images/gallery3.jpg"
                         alt="School gallery photograph 3"
                         loading="lazy">
-
-                    <img src="images/gallery4.jpg"
+                        <p>Gallery Image 3</p>
+                    </div>
+                    <div><img src="images/gallery4.jpg"
                         alt="School gallery photograph 4"
                         loading="lazy">
+                        <p>Gallery Image 4</p>
+                    </div>
 
-                </div>
+                </section>
 
             </section>
 
@@ -393,11 +431,6 @@
                 The Giantsteps Trasjo School.
                 All Rights Reserved.
             </p>
-
-            <p>
-                Last Modified: <span id="last-modified"></span>
-            </p>
-
         </div>
 
     </footer>

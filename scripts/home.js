@@ -2,24 +2,29 @@
 // 1. HAMBURGER MENU
 // ======================================
 
-const menuButton = document.querySelector("#menu-button");
+const menuButton = document.querySelector(".btn");
 const navigation = document.querySelector("#navigation");
 
 menuButton.addEventListener("click", () => {
 
     navigation.classList.toggle("show");
 
+    if (menuButton.textContent === "☰" && navigation.classList.contains("show")) {
+        menuButton.textContent = "✕";
+    } else {
+        menuButton.textContent = "☰";
+    }
+
     const isOpen = navigation.classList.contains("show");
 
-    menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute("aria-expanded", isOpen); 
 
     menuButton.setAttribute(
         "aria-label",
         isOpen ? "Close navigation menu" : "Open navigation menu"
     );
-
+    const menuBtn = document.querySelector("#menuBtn");
 });
-
 
 
 // ======================================

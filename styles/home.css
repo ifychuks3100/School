@@ -67,24 +67,17 @@ header {
 
 /* HAMBURGER BUTTON */
 
-#menu-button {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 32px;
-    height: 25px;
+.btn {
+  
+    width: 50px;
+    height: 100%;
+    text-align: center;
     padding: 0;
-    border: none;
+    margin: 0;
     background: none;
     cursor: pointer;
-}
-
-#menu-button span {
-    display: block;
-    width: 100%;
-    height: 3px;
-    background-color: #062c65;
-    border-radius: 5px;
+    font-size: 30px;
+    font-weight: bold;
 }
 
 /* NAVIGATION */
@@ -101,7 +94,9 @@ nav {
 
 nav.show {
     display: flex;
+
 }
+
 
 nav a {
     width: 100%;
@@ -301,6 +296,9 @@ nav a:hover {
 
 .program-activities {
     padding: 30px 18px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
 }
 
 .programs h2,
@@ -393,12 +391,14 @@ nav a:hover {
 .principal-gallery {
     background-color: #eaf3fc;
     padding: 30px 18px;
+    /* border:1px solid #062c65; */
 }
 
 .principal-section {
     display: grid;
     grid-template-columns: 1fr;
     gap: 18px;
+    /* border:1px solid #062c65; */
 }
 
 .principal-section > img {
@@ -410,6 +410,11 @@ nav a:hover {
     border-radius: 12px;
     margin: 0 auto;
 }
+.principal-message
+{
+    padding: 30px;
+    border-bottom: 1px solid black;
+}
 
 .principal-message h2 {
     color: #062c65;
@@ -418,14 +423,20 @@ nav a:hover {
 }
 
 .principal-message p {
-    font-size: 14px;
+    font-size: 18px;
     line-height: 1.8;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 600;
+    color: #020821;
+    font-style: italic;
+    text-align: center;
 }
 
 .principal-message h3 {
     color: #062c65;
-    font-size: 16px;
+    font-size: 20px;
     margin-top: 15px;
+    text-align: center;
 }
 
 
@@ -435,6 +446,7 @@ nav a:hover {
 
 .gallery-section {
     margin-top: 35px;
+    /* border:1px solid #062c65; */
 }
 
 .gallery-heading {
@@ -457,177 +469,67 @@ nav a:hover {
 }
 
 .gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-}
-
-.gallery-container img {
     width: 100%;
-    height: 130px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* ======================================
-   ABOUT PAGE
-====================================== */
-
-/* ABOUT HERO */
-
-.about-hero {
-    /* min-height: 350px; */
-    padding: 0;
-    margin: 0 auto;
+    height: 450px;
     position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
+    overflow: hidden;
 }
 
-.about-hero img{
-    width:100%;
+.gallery-container div {
+    width: 70%;
     height: 100%;
-    /* display: block; */
-    position: relative;
-    object-fit: cover;
-    object-position: center;
-}
-
-.about-hero-content {
     position: absolute;
-    /* z-index: 1; */
-    /* max-width: 650px; */
-    background-color: rgba(18, 9, 9, 0.678);
-    align-content: center;
-    
-    height:100%;
+    left: 15%;
+    animation: slide 12s infinite;
+}
+
+.gallery-container div img {
     width: 100%;
-}
-
-.about-hero h1 {
-    justify-self: center;
-    font-size: 38px;
-
-}
-
-.about-hero p {
-    font-size: 16px;
-    margin-bottom: 25px;
-}
-
-
-
-
-/* SCHOOL STORY */
-
-.school-story {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-}
-
-.story-image img {
-    width: 100%;
-    max-height: 350px;
+    height: 90%;
     object-fit: cover;
     border-radius: 8px;
 }
 
-.story-content h2 {
-    color: #062c65;
-    font-size: 25px;
-    margin-bottom: 15px;
+/* Animation delays */
+.gallery-container div:nth-child(1) {
+    animation-delay: 0s;
 }
 
-.story-content p {
-    font-size: 15px;
-    margin-bottom: 15px;
+.gallery-container div:nth-child(2) {
+    animation-delay: 4s;
 }
 
-
-/* SCHOOL HISTORY */
-
-.school-history {
-    background-color: #f4f7fc;
+.gallery-container div:nth-child(3) {
+    animation-delay: 8s;
 }
 
-.history-content {
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-}
+/* Sliding animation */
+@keyframes slide {
 
-.history-content p {
-    margin-bottom: 15px;
-    font-size: 15px;
-}
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
 
+    8% {
+        transform: translateX(0);
+        opacity: 1;
+    }
 
-/* MISSION AND VISION */
+    30% {
+        transform: translateX(0);
+        opacity: 1;
+    }
 
-.mission-vision-container {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-}
+    38% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
 
-.mission-card,
-.vision-card {
-    padding: 30px 20px;
-    text-align: center;
-    background-color: #f4f7fc;
-    border-radius: 8px;
-    border-bottom: 4px solid #e49b17;
-}
-
-.card-icon {
-    font-size: 35px;
-    margin-bottom: 10px;
-}
-
-.mission-card h3,
-.vision-card h3 {
-    color: #062c65;
-    margin-bottom: 12px;
-}
-
-.mission-card p,
-.vision-card p {
-    font-size: 14px;
-}
-
-
-/* CORE VALUES */
-
-.core-values {
-    background-color: #f4f7fc;
-}
-
-.values-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-}
-
-.value-card {
-    background-color: white;
-    padding: 20px 12px;
-    text-align: center;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-}
-
-.value-card h3 {
-    color: #062c65;
-    font-size: 16px;
-    margin-bottom: 10px;
-}
-
-.value-card p {
-    font-size: 13px;
+    100% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
 }
 
 
@@ -656,34 +558,6 @@ nav a:hover {
     font-size: 14px;
 }
 
-
-/* CALL TO ACTION */
-
-.about-cta {
-    background-color: #062c65;
-    color: white;
-    text-align: center;
-    padding: 45px 20px;
-}
-
-.about-cta h2 {
-    font-size: 25px;
-    margin-bottom: 12px;
-}
-
-.about-cta p {
-    font-size: 15px;
-    margin-bottom: 22px;
-}
-
-.about-cta a {
-    display: inline-block;
-    background-color: #e49b17;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 5px;
-    font-weight: bold;
-}
 
 
 /* =========================================
