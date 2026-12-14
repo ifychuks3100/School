@@ -497,7 +497,7 @@ nav a:hover {
     height: 100%;
     position: absolute;
     left: 15%;
-    animation: slide 12s infinite;
+    animation: slide 16s infinite;
 }
 
 .gallery-container div img {
@@ -514,6 +514,8 @@ nav a:hover {
 }
 
 /* Animation delays */
+
+
 .gallery-container div:nth-child(1) {
     animation-delay: 0s;
 }
@@ -526,25 +528,29 @@ nav a:hover {
     animation-delay: 8s;
 }
 
+.gallery-container div:nth-child(4) {
+    animation-delay: 12s;
+}
+
+
 /* Sliding animation */
 @keyframes slide {
-
     0% {
         transform: translateX(100%);
         opacity: 0;
     }
 
-    8% {
+    5% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    25% {
         transform: translateX(0);
         opacity: 1;
     }
 
     30% {
-        transform: translateX(0);
-        opacity: 1;
-    }
-
-    38% {
         transform: translateX(-100%);
         opacity: 0;
     }
@@ -554,7 +560,6 @@ nav a:hover {
         opacity: 0;
     }
 }
-
 
 /* WHY CHOOSE US */
 
