@@ -344,15 +344,11 @@
     .program-card {
         min-width: 0;
         padding: 15px;
-        height: 100vh;
+        height: 90vh;
     }
 
     .program-card img {
         height: 150px;
-    }
-
-    .program-card h3 {
-        font-size: 17px;
     }
 
     .activities {
