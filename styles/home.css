@@ -50,9 +50,9 @@ header {
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    padding: 5px 18px;
+    padding: 0px 18px;
     background-color: white;
-    height: 12vh;
+    height: 10vh;
     position: sticky;
     top: 0;
     z-index: 100;
